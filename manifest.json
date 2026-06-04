@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-knowledge-seeking",
+  "name": "Knowledge Seeking",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "A clean architecture Obsidian plugin for Quran, Hadith, and Tafsir knowledge workflows.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "obsidian-knowledge-seeking",
+  "version": "0.1.0",
+  "description": "An Obsidian community plugin for Quran, Hadith, and Tafsir knowledge seeking workflows.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.js --watch",
+    "build": "node esbuild.config.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.4",
+    "typescript": "^5.8.3"
+  }
+}
